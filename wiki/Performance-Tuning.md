@@ -37,7 +37,7 @@ When zram-size is set to `ram`, zram-generator will look up the physical ram siz
 > - Verify your configuration with `zramctl` and `swapon --show`.
 > - With the zstd compression algorithm, you can experiment with higher zram amounts, ie: `zram-size = ram * 1.5`
 
-**Using zram-generator**  
+### Using zram-generator  
 The `zram-generator` or `systemd-zram-generator` package must be installed and requires a configuration text file. Many distros use zram-generator by default. Use a text editor to modify the existing file or create your own file in `/etc/systemd` named `zram-generator.conf`.  
 Copy this example:
 ```
@@ -49,7 +49,7 @@ compression-algorithm = zstd
 ```
 
 
-**Swap file**  
+### Swap file 
 If you prefer not to use zram, a swap file will need to be [configured](https://wiki.archlinux.org/title/Swap#Swap_file). Btrfs users please follow the [Btrfs instructions](https://wiki.archlinux.org/title/Btrfs#Swap_file). We recommend configuring at least a combined 50GB RAM + swap, though more may be needed depending on your system memory usage.
 - For 16GB RAM: At least 34GB swap.
 - For 32GB RAM: At least 18GB swap.
