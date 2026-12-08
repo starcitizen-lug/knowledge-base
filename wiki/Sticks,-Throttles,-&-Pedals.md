@@ -240,10 +240,10 @@ ACTION=="add", SUBSYSTEM=="input", KERNEL=="event*", \
 
 ### Steam Controller Issues
 - Do not launch Star Citizen through Steam. This may work at first but will most likely trip EAC errors eventually.
-- Run Steam in the background with your preferred layout in the desktop layout slot in the Steam Input settings. Launch Star Citizen normally.
-- To toggle between the gamepad and desktop templates while the game is running, hold the start/hamburger button for a few seconds.
+- Run Steam in the background and launch Star Citizen normally. By default, Steam Input will use desktop layout mode.
+- To toggle between the gamepad and desktop layouts while the game is running, hold the start/hamburger button for a few seconds. This quick toggle may not work if you use a non-default desktop layout.
 - For partially working sticks/buttons, open the [Wine Game Controllers Settings](#accessing-wine-game-controllers-settings) and, under `Advanced settings`, check `Disable hidraw`.
-- For issues using terminals, use mouse control mode.
+- For issues using terminals, inventory, etc., use desktop layout mode.
 
 ### Rudder pedals not recognized
 If your pedals aren't being recognized by Star Citizen but work on Linux, it may be that it has been classified as something else than rudder pedals. This often happens because there are no buttons, and various OS functions assume it might be an accelerometer or similar.
