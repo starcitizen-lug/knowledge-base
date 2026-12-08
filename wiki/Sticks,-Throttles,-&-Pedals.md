@@ -238,6 +238,11 @@ ACTION=="add", SUBSYSTEM=="input", KERNEL=="event*", \
 - For partially working gamepads unable to bind any buttons, open the [Wine Game Controllers Settings](#accessing-wine-game-controllers-settings) and, under `Advanced settings`, check `Disable hidraw`.
 - For an invisible cursor in-game when toggling Interaction Mode, enable the software cursor in a [USER.cfg](/Tips-and-Tricks#usercfg) file.
 
+### Steam Controller Issues
+- Do not launch Star Citizen through Steam. This may work at first but will most likely trip EAC errors eventually.
+- Run Steam in the background with your preferred layout in the desktop layout slot in the Steam Input settings. Launch Star Citizen normally.
+- For partially working sticks/buttons, open the [Wine Game Controllers Settings](#accessing-wine-game-controllers-settings) and, under `Advanced settings`, check `Disable hidraw`. If that doesn't work, select the connected device(s) and click the `Disable` button.
+
 ### Rudder pedals not recognized
 If your pedals aren't being recognized by Star Citizen but work on Linux, it may be that it has been classified as something else than rudder pedals. This often happens because there are no buttons, and various OS functions assume it might be an accelerometer or similar.
 
