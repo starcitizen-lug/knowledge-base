@@ -136,17 +136,6 @@ boot.kernel.sysctl = {
 };
 ```
 
-## Steam Deck Installation
-The Steam Deck is resource limited and Star Citizen performance will be poor. Some Penguins have been able to run the game with the following configuration:
-- Increase the [zram](/Performance-Tuning#zram--swap) config file to be `size=ram`
-- Create a 32gb+ [swap file](/Performance-Tuning#zram--swap) for the Steam Deck. Create it under `/home` instead of `/` to protect it from being wiped out by SteamOS updates.
-- Configure the max allocation of ram to vram
-- Install Star Citizen using the [AppImage](/Tips-and-Tricks#how-to-run-the-lug-helper) or a flatpak [third party launcher](#third-party-launchers)
-- Global steaminput for controller in desktop mode by using
-  ```
-  xdg-open steam://forceinputappid/<steam_app_id_or_url_escaped_name_of_any_steam_shortcut
-  ```
-
 
 ## Third Party Launchers
 
@@ -224,3 +213,14 @@ The Steam Deck is resource limited and Star Citizen performance will be poor. So
 > We do not recommend installing Star Citizen within Steam. While it can be done, it creates several issues that we feel are not worth the effort to try to work around. For example, it limits configurability options, does not invoke needed protonfixes by default, and can result in EAC errors.
 > 
 > We believe you will have a much better experience following our [Quick Start Guide](/Quick-Start-Guide). If you want to use Steam's proton, you may use umu-launcher by following the [Proton Installation](#proton-installation) instructions above.
+
+#### Steam Deck Installation
+The Steam Deck is resource limited and Star Citizen performance will be poor. Some Penguins have been able to run the game with the following configuration:
+- Increase the [zram](/Performance-Tuning#zram--swap) config file to be `size=ram`
+- Create a 32gb+ [swap file](/Performance-Tuning#zram--swap) for the Steam Deck. Create it under `/home` instead of `/` to protect it from being wiped out by SteamOS updates.
+- Configure the max allocation of ram to vram
+- Install Star Citizen using the [AppImage](/Tips-and-Tricks#how-to-run-the-lug-helper) or a flatpak [third party launcher](#third-party-launchers)
+- Global steaminput for controller in desktop mode by using
+  ```
+  xdg-open steam://forceinputappid/<steam_app_id_or_url_escaped_name_of_any_steam_shortcut
+  ```
