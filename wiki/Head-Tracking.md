@@ -131,7 +131,7 @@ TrackIR 4/5 can work by using [this fork of linuxtrack](https://gitlab.com/fwfa1
 2. In the `model setup` tab, select your `model name`, likely to be `NP track clip pro` or `NP track clip`. If using pro clip, specify which side of the head its mounted on.
 3. Click `save` and then `start` the tracking for testing purposes.
 4. In `device setup` you can tune the `blob size` and `threshholds` for tracking, seen in the `camera view` window.
-5. ``start`` the tracking, note that you may need to move your tracker outside the trackers view briefly on initial startup depending on your settings, this is a bug. Once tracking is working in the ``camera view`` or ``3d view``, Launch Star Citizen. SC may require you to enable trackir in the settings menus if not done already, which may require a client restart the first time.
+5. `start` the tracking, note that you may need to move your tracker outside the trackers view briefly on initial startup depending on your settings, this is a bug. Once tracking is working in the `camera view` or `3d view`, Launch Star Citizen. SC may require you to enable trackir in the settings menus if not done already, which may require a client restart the first time.
 6. In the `tracking setup` tab, you can choose your sensitivity curves. Note that the profile `Default` will not be used for a game; you will need to set `profile name` to `star citizen`.
 7. `save` your changes.
 
