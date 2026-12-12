@@ -18,6 +18,8 @@ Workarounds to try:
 - LUG [Wine Wayland](/Tips-and-Tricks#wine-wayland) helps mitigate this for some
 - In the RSI Launcher > Settings > Notifications turn off the overlay
 - Display scaling beyond 100% may exacerbate the issue
+- Enable the software cursor in a [USER.cfg](/Tips-and-Tricks#usercfg) file with `pl_pit.forceSoftwareCursor = 1`. Confirmed working on Ubuntu 26.04 / Gnome Wayland (game running through XWayland), NVIDIA RTX 4070 Ti with driver 595 and the LUG wine runner 11.21, where interaction mode, kiosks and inventory screens were unusable without it
+  - Side effect: faint "ghost" copies of the cursor may appear in some UI screens. Clicks still work normally
 - Switching to an alternate desktop environment may help; most Gnome users don't seem to experience this issue as severely
 - You may try building xwayland with [this patch](https://github.com/Nobara-Project/rpm-sources/blob/main/baseos/xorg-x11-server-Xwayland/xwayland-pointer-warp-fix.patch) applied. If using KDE and patching xwayland, you will also need to install [Gamescope](/Tips-and-Tricks#gamescope) and use the `--force-grab-cursor` option
 
@@ -35,6 +37,7 @@ Workarounds to try:
 ## Multiple cursors in game UI
 Contribute to [STARC-197300](https://issue-council.robertsspaceindustries.com/projects/STAR-CITIZEN/issues/STARC-197300) and [STARC-196095](https://issue-council.robertsspaceindustries.com/projects/STAR-CITIZEN/issues/STARC-196095)
 - Edit [USER.cfg](/Tips-and-Tricks#usercfg) to remove software cursor override
+- Note: If you enabled the software cursor to work around [cursor warp issues in interaction mode](#mousecursor-warp-issues-and-view-snapping-in-interaction-mode), removing it may bring those issues back
 
 
 ## Mouse cursor escaping the game window
