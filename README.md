@@ -6,12 +6,17 @@ Click the above link for information about installing and running Star Citizen o
 
 ## Contributing
 
-If you find anything we could improve in the wiki, feel free to open an issue!  
-**To submit a pull request, fork this repo and modify the markdown files within in the wiki directory.**
+Please read the [Contributor's Guide](https://github.com/starcitizen-lug/knowledge-base?tab=contributing-ov-file) to begin.  
 
 ❤️ Many thanks to everyone who has contributed Pull Requests and Issue Reports!
 
 You can view commit graphs for the wiki's contributors [here](https://github.com/starcitizen-lug/knowledge-base/graphs/contributors).
+
+## How to Support
+
+The best way to support the LUG is by contributing to this wiki.
+
+To donate to the volunteers who maintain the wiki, see the **Sponsor this Project** section in the right sidebar.  
 
 ## Socials
 
