@@ -16,7 +16,7 @@ You can view commit graphs for the wiki's contributors [here](https://github.com
 
 The best way to support the LUG is by contributing to this wiki.
 
-To donate to the volunteers who maintain the wiki, see the **Sponsor this Project** section in the right sidebar.  
+To donate to the volunteers who maintain LUG community resources like the Wiki, see the **Sponsor this Project** section in the right sidebar.  
 
 ## Socials
 
