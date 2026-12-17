@@ -51,10 +51,10 @@ md_message: "You are viewing raw source files... Go to https://wiki.starcitizen-
 - Try using a different [wine runner](/Tips-and-Tricks#recommended-runners)
 
 
-## RSI Launcher Black or white window
+## RSI Launcher black or white window
+- If the RSI Launcher just updated, quit it and restart it. This can happen for the first launch after an update.
 - Reset the launcher by pressing Ctrl+Shift+Alt+R
-- This sometimes happens for the first launch after the RSI Launcher updates itself. Try quitting the RSI Launcher and restarting it
-- switch to [LUG Wine Wayland](#how-to-add-a-wine-runner)
+- Switch to [LUG Wine Wayland](/Tips-and-Tricks#wine-wayland)
 
 
 ## RSI Launcher empty or crash
