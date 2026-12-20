@@ -21,9 +21,11 @@ md_message: "You are viewing raw source files... Go to https://wiki.starcitizen-
 1. Download our [LUG Helper](https://github.com/starcitizen-lug/lug-helper/releases/latest) (Distro packages are listed [here](https://github.com/starcitizen-lug/lug-helper#installation))
 2. [Launch](/Tips-and-Tricks#how-to-run-the-lug-helper) the LUG Helper and select `Install Star Citizen`.
 3. Allow the Preflight Check to fix any issues it finds before proceeding!
-4. When the Helper asks, select a location for the Wine prefix on a Linux partition with approximately 150GB available. This directory will contain the game. Avoid HDDs and NTFS filesystems.
-5. After the install completes, run the RSI Launcher, log in, and click Install to finish installing the game. **Do not** change the default install location `C:\Program Files\Roberts Space Industries`!
-6. Launch the game. See you in the 'verse!
+4. When the Helper asks, select a location for the Wine prefix on a Linux partition on an SSD with approximately 160GB available. This directory will contain the entire game.  
+   - Do not use a HDD
+   - Do not use any NTFS Windows filesystems or drivers, these are at best read only and written files will become corrupted
+6. After the install completes, run the RSI Launcher, log in, and click Install to finish installing the game. **Do not** change the default install location `C:\Program Files\Roberts Space Industries`!
+7. Launch the game. See you in the 'verse!
 
 ## After Installation
 
