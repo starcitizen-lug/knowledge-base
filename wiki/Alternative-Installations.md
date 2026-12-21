@@ -84,37 +84,6 @@ _Distributions that use /etc/security/limits.conf_
    GAMEID="umu-starcitizen" PROTONPATH="GE-Proton" umu-run "~/Games/umu/umu-starcitizen/drive_c/Program Files/Roberts Space Industries/RSI Launcher/RSI Launcher.exe"
    ```
 
-## Flatpak Installation
-{: .important }
-> Do not change the game path in the RSI Launcher. Instead, put the game prefix on the game location you want
->
-> Ensure the install location is whitelisted using Flatseal or similar methods.
->
-> The RSI Launcher does not support temp paths via xdg-portals.
-
-Flatpak repository or [latest release](https://github.com/mactan-sc/rsilauncher/releases/latest)  
-For configuration and settings refer to [https://github.com/mactan-sc/rsilauncher](https://github.com/mactan-sc/rsilauncher)  
-1.  Add the repo
-```
-flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-```
-```
-flatpak remote-add --user --if-not-exists RSILauncher https://mactan-sc.github.io/rsilauncher/RSILauncher.flatpakrepo
-```
-2.  install the rsi launcher flatpak
-```  
-flatpak install -y --user --noninteractive RSILauncher io.github.mactan_sc.RSILauncher
-```
-3.  run the rsi launcher flatpak
-```
-flatpak run io.github.mactan_sc.RSILauncher
-```
-4. Refer to [documentation](https://github.com/mactan-sc/rsilauncher) for configuration tips including setting the game location
-```
-### Override game location using CLI or Flatseal ###
-flatpak override --user --filesystem=/path/to/your/prefix
-flatpak override --user --env=WINEPREFIX=/path/to/your/prefix io.github.mactan_sc.RSILauncher
-```
 
 ## NixOS Installation
 
