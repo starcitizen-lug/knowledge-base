@@ -144,7 +144,3 @@ Tobii-faithful
 Linux runtime for the Tobii Eye Tracker 5: head tracking and gaze for games that ship with Tobii's own game integration DLL  
 1. Follow instructions on [https://github.com/SciFi-Bob/tobii-faithful/releases](https://github.com/SciFi-Bob/tobii-faithful/releases)
 
-
-Tobii-linux
-Linux user-space runtime for Tobii Eye Tracker 5 with Star Citizen support  
-1. Follow instructions on [https://github.com/njmill/tobii-linux](https://github.com/njmill/tobii-linux)
