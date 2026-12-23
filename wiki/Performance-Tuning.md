@@ -85,6 +85,21 @@ ReBar is a PCI Express feature that lets your CPU access the GPU memory buffer a
 Enabling ReBar in your UEFI BIOS settings following your manufacturer's instructions may improve frametimes
 
 
+## Optiscaler
+OptiScaler is a tool that lets you manage up-scaling and frame generation in games
+- Download [optiscaler nightly](https://github.com/optiscaler/OptiScaler-nightly/releases)
+- Extract all the files to your [game install](/Tips-and-Tricks#where-is-my-wine-prefix-where-is-my-liveptu-directory)'s `Bin64` directory 
+- Edit the Optiscaler.ini set `vulkan = true` and `VulkanExtensionSpoofing = true`
+- In a terminal run `chmod +x  ./setup_linux.sh`
+- In a terminal execute `./setup_linux.sh`, pick all the default options
+- [Edit your launch script](/Tips-and-Tricks#how-to-edit-the-launch-script) and modify `WINEDLLOVERRIDES` to include
+  ```
+  WINEDLLOVERRIDES=dxgi.dll=n,b
+  ```
+- Select DLSS in game for upscaler
+- Press the insert key and select FSR 4.1.2 from the dropdown
+
+
 ## Feral GameMode
 
 For most configurations, Gamemode does not seem to result in significant performance benefits. If you wish to experiment with its capabilities, install `gamemode` from your package manager, then refer to the Gamemode [repository](https://github.com/FeralInteractive/gamemode) for configuration instructions.
