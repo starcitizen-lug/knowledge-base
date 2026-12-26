@@ -65,7 +65,7 @@ Contribute to [STARC-197300](https://issue-council.robertsspaceindustries.com/pr
 
 
 ## Non-US keyboard keys not working
-- Use the LUG Helper to [switch to a wine](/Tips-and-Tricks#how-to-add-a-wine-runner) 11.18 or **newer**
+- Use the LUG Helper to [switch to a wine](/Tips-and-Tricks#how-to-add-a-wine-runner) latest LUG wine wayland
 - If latest wine does not work, try using **older** staging wine
   1. [Switch to a wine](/Tips-and-Tricks#how-to-add-a-wine-runner) 11.7 or **older** with **staging** in the name
   2. Use the LUG Helper Maintenance menu `Open Wine prefix configuration` button to run winecfg
