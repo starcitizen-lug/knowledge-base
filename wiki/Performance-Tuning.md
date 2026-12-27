@@ -82,7 +82,9 @@ MESA_SHADER_CACHE_MAX_SIZE=10G
 
 ## Resizeable Bar - ReBar
 ReBar is a PCI Express feature that lets your CPU access the GPU memory buffer at once instead of in smaller chunks  
-Enabling ReBar in your UEFI BIOS settings following your manufacturer's instructions may improve frametimes
+Enabling ReBar in your UEFI BIOS settings following your manufacturer's instructions may improve frame-times
+1. Disable CSM (Compatibility Support Module)
+2. Enable Resizeable Bar or Above 4G Encoding. These are the same thing
 
 
 ## Optiscaler
