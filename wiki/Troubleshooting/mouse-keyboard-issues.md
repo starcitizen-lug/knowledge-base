@@ -22,14 +22,15 @@ Workarounds to try:
 - You may try building xwayland with [this patch](https://github.com/Nobara-Project/rpm-sources/blob/main/baseos/xorg-x11-server-Xwayland/xwayland-pointer-warp-fix.patch) applied. If using KDE and patching xwayland, you will also need to install [Gamescope](/Tips-and-Tricks#gamescope) and use the `--force-grab-cursor` option
 
 
-## Mouse/Cursor restricted to a region smaller than the display, or clicks offset from cursor
+## Mouse clicks offset from cursor or restricted to a region smaller than the display
+- Try disabling any window scaling that is active in your DE/WM, extension, or third party utility
 - Create [USER.cfg](/Tips-and-Tricks#usercfg) in the LIVE, PTU, EPTU, TECH-PREVIEW directory
  ```
  #set to your display resolution) tech support
  r_width = 3440
  r_height = 1440
  ```
-- Hyprland users: Try using the in-game fullscreen option instead of the Hyprland equivalent.
+- Hyprland users: Try using the in-game fullscreen option instead of the Hyprland equivalent
 
 
 ## Multiple cursors in game UI
