@@ -89,7 +89,7 @@ Enabling ReBar in your UEFI BIOS settings following your manufacturer's instruct
 
 ## Optiscaler
 OptiScaler is a tool that lets you manage up-scaling and frame generation in games
-- Use the [LUG Helper](#how-to-run-the-lug-helper) to switch to an [Experimental LUG Wine](#how-to-add-a-wine-runner)
+- Use the [LUG Helper](/Tips-and-Tricks#how-to-run-the-lug-helper) to switch to an [Experimental LUG Wine](/Tips-and-Tricks#how-to-add-a-wine-runner)
 - Download [optiscaler nightly](https://github.com/optiscaler/OptiScaler-nightly/releases)
 - Extract all the files to your [game install](/Tips-and-Tricks#where-is-my-wine-prefix-where-is-my-liveptu-directory)'s `Bin64` directory 
 - Edit the Optiscaler.ini set `vulkan = true` and `VulkanExtensionSpoofing = true`
