@@ -11,6 +11,11 @@ md_message: "You are viewing raw source files... Go to https://wiki.starcitizen-
 ## Current known issues
 - See the Nvidia section of our [latest news](/#news) for the ways in which Nvidia is being special today.
 
+## Crash when using Vulkan renderer
+- Symptom: The game crashes immediately, but DX11 mode works
+- Use the [LUG Helper](/Tips-and-Tricks#how-to-run-the-lug-helper) to switch to an [Experimental LUG Wine](/Tips-and-Tricks#how-to-add-a-wine-runner)
+- Contribute to [this Issue Council report](https://issue-council.robertsspaceindustries.com/projects/STAR-CITIZEN/issues/STARC-225883)
+
 ## Crash when taking shield damage in-game
 - There is a shield rendering bug that causes the game to crash. It seems to affect 1000 series cards.
 - There is currently no known workaround other than switching cards. We recommend AMD.
