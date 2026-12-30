@@ -16,6 +16,6 @@ excerpt_separator: <!--more-->
 > Workaround to try:
 >
 > - Switch to LUG [Wine Wayland](/Tips-and-Tricks#wine-wayland)
-> - Turn off Notification Overlay in RSI Launcher settings
+> - Turn off Notification Overlay in RSI Launcher settings. `Settings > Notifications > Display` and turn off `Overlay`
 >
 > See the [Mouse and Keyboard Issues](/Troubleshooting/mouse-keyboard-issues) section for more
