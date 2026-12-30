@@ -16,7 +16,7 @@ md_message: "You are viewing raw source files... Go to https://wiki.starcitizen-
 
 Workarounds to try:
 - LUG [Wine Wayland](/Tips-and-Tricks#wine-wayland) helps mitigate this for some
-- In the RSI Launcher, navigate to `Settings > Notifications > Dispaly` and turn off the `Overlay`
+- In the RSI Launcher, navigate to `Settings > Notifications > Display` and turn off the `Overlay`
 - Display scaling beyond 100% may exacerbate the issue
 - Switching to an alternate desktop environment may help; most Gnome users don't seem to experience this issue as severely
 - You may try building xwayland with [this patch](https://github.com/Nobara-Project/rpm-sources/blob/main/baseos/xorg-x11-server-Xwayland/xwayland-pointer-warp-fix.patch) applied. If using KDE and patching xwayland, you will also need to install [Gamescope](/Tips-and-Tricks#gamescope) and use the `--force-grab-cursor` option
