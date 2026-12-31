@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Crash when using Vulkan renderer"
-categories: nvidia-news
+categories: nvidia-news nvidia
 tags: active
 excerpt_separator: <!--more-->
 ---
